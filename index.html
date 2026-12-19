@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ML Projects — Line-by-Line Code Guide (EN / AR)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="brand">
+        <div class="brand-logo">ML</div>
+        <div>
+          <div class="brand-title">ML Projects Explained</div>
+          <div class="brand-sub">Line-by-Line · Every Number &amp; Secret · EN + عربي</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="menuToggle" class="icon-btn mobile-only" title="Toggle cell menu" aria-label="Toggle cell menu" aria-expanded="false">☰</button>
+        <div class="lang-switch" role="group" aria-label="Language filter">
+          <button data-lang="both" class="active" title="Show English and Arabic">Both</button>
+          <button data-lang="en" title="English only">EN</button>
+          <button data-lang="ar" title="Arabic only">عربي</button>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Toggle light / dark mode" aria-label="Toggle theme">☀️</button>
+      </div>
+    </div>
+
+    <div class="project-tabs" id="projectTabs" role="tablist"></div>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head mobile-only">
+        <span class="sidebar-label" style="margin:0;">Cells &amp; Sections</span>
+        <button id="closeSidebar" class="icon-btn" aria-label="Close menu">✕</button>
+      </div>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="Search code, numbers, Arabic..." />
+      </div>
+      <div class="sidebar-label desktop-only">Cells &amp; Sections</div>
+      <nav id="cellNav" class="cell-nav"></nav>
+    </aside>
+
+    <main class="content" id="mainContent">
+      <section id="heroSection" class="hero"></section>
+      <section id="numbersSection" class="numbers-grid"></section>
+      <div id="cellsContainer" class="cells-container"></div>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
